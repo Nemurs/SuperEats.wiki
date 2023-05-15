@@ -26,3 +26,9 @@
 * Logged in users can submit reviews for places they have ordered from.
 * Logged in users can edit and delete their reviews.
 
+## Bonus Features
+
+* Google Maps API integration so you can see restaurant/business locations on map.
+* AWS integration for pictures.
+* Allow users to search for restaurants/businesses.
+
