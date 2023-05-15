@@ -31,4 +31,5 @@
 * Google Maps API integration so you can see restaurant/business locations on map.
 * AWS integration for pictures.
 * Allow users to search for restaurants/businesses.
+* Favorites Section
 
