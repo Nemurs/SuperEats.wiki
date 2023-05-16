@@ -28,4 +28,42 @@
 #### Sidebar -- Logged out
 <img width="1438" alt="Logged out Profile Sidebar" src="https://github.com/Nemurs/SuperEats/assets/118857412/f1e8ef4f-a85f-4cde-9dc6-b77dbca23b34">
 
+## Main Page
 
+#### Top
+<img width="1680" alt="Main Page 1" src="https://github.com/Nemurs/SuperEats/assets/118857412/ce66266c-e62a-4e33-aedb-4f3063c52449">
+
+#### Bottom
+<img width="1680" alt="Main Page 2" src="https://github.com/Nemurs/SuperEats/assets/118857412/3a97fcc8-c452-4077-83b9-d05bf8ac50fb">
+
+## Individual Business
+
+#### Top
+<img width="1680" alt="Detailed Business View 1" src="https://github.com/Nemurs/SuperEats/assets/118857412/dea42143-e12f-4df2-bc7f-3d3bb7643d92">
+
+#### Bottom
+<img width="1680" alt="Detailed Business View 2" src="https://github.com/Nemurs/SuperEats/assets/118857412/08829293-96ef-4302-ae1e-52a5f13aa6d3">
+
+#### Item Preview
+<img width="1680" alt="Item Preview" src="https://github.com/Nemurs/SuperEats/assets/118857412/e2d88caf-b8ca-412b-bf70-96dcaec12ea2">
+
+## Cart
+
+#### Empty Cart
+<img width="1680" alt="Empty Cart" src="https://github.com/Nemurs/SuperEats/assets/118857412/e9bed4ba-9226-4dae-900d-111ccdb5fa74">
+
+#### Cart with Item
+<img width="1680" alt="Cart with Item" src="https://github.com/Nemurs/SuperEats/assets/118857412/1be94bc1-e536-47e3-89bd-4a01e286547a">
+
+#### Cart Icon
+<img width="102" alt="Cart Icon" src="https://github.com/Nemurs/SuperEats/assets/118857412/0aa41a80-62a3-4d33-99d6-a98cbd77c5d6">
+
+## Reviews
+
+#### Modal
+<img width="1074" alt="review modal" src="https://github.com/Nemurs/SuperEats/assets/118857412/49ca226b-8b6b-47e8-b31c-a0684653fc63">
+
+## Orders
+
+#### Past orders with reviews
+<img width="1680" alt="Past Orders with reviews" src="https://github.com/Nemurs/SuperEats/assets/118857412/d4326c95-6e79-4963-a478-807d11c75d0d">
