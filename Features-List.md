@@ -6,7 +6,7 @@
 * Logged in users are directed to the home page where they can view all of the available restaurants/businesses with the list of places that they've ordered from before at the top.
 * Logged out users are directed to the home page.
 
-## Restaurants - Read
+## Businesses/Restaurants - Read
 
 * All users can see all of the available restaurants/businesses.
 
