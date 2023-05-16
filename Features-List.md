@@ -3,16 +3,16 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like ordering and reviewing).
-* Logged in users are directed to the home page where they can view all of the available restaurants/businesses with the list of places that they've ordered from before at the top.
+* Logged in users are directed to the home page where they can view all of the available businesses with the list of places that they've ordered from before at the top.
 * Logged out users are directed to the home page.
 
-## Businesses/Restaurants - Read
+## Businesses - Read
 
-* All users can see all of the available restaurants/businesses.
+* All users can see all of the available businesses.
 
 ## Items - Read
 
-* All users can see all of the available items that belong to a certain restaurant/business.
+* All users can see all of the available items that belong to a certain business.
 
 ## Orders - Create, Read, Update, & Delete
 
@@ -28,8 +28,8 @@
 
 ## Bonus Features
 
-* Google Maps API integration so you can see restaurant/business locations on map.
+* Google Maps API integration so you can see business locations on map.
 * AWS integration for pictures.
-* Allow users to search for restaurants/businesses.
+* Allow users to search for businesses.
 * Favorites Section
 
