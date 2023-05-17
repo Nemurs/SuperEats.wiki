@@ -6,14 +6,6 @@
 * Logged in users are directed to the home page where they can view all of the available businesses with the list of places that they've ordered from before at the top.
 * Logged out users are directed to the home page.
 
-## Businesses - Read
-
-* All users can see all of the available businesses.
-
-## Items - Read
-
-* All users can see all of the available items that belong to a certain business.
-
 ## Orders - Create, Read, Update, & Delete
 
 * Logged in users can submit orders by adding items to their cart.
@@ -25,6 +17,14 @@
 * All users can view reviews
 * Logged in users can submit reviews for places they have ordered from.
 * Logged in users can edit and delete their reviews.
+
+## Businesses - Read
+
+* All users can see all of the available businesses.
+
+## Items - Read
+
+* All users can see all of the available items that belong to a certain business.
 
 ## Bonus Features
 
