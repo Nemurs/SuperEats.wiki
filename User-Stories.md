@@ -37,20 +37,6 @@
 
 ***
 
-## Businesses
-
-* As any user, I want to be able to view all of the available businesses and navigate them by category.
-
-***
-
-## Items
-
-* As any user, I want to be able to view all of the available items from a business in a list.
-* As any user, I want to be able to click a specific item from a business and get a popup with all of its detailed information.
-
-***
-
-
 ## Orders
 
 * As a logged in user, I should be able to click on the 'add to cart' button and it should add all of the items from 1 business into 1 cart. 
@@ -67,3 +53,15 @@
 * As a logged in user, I should be able to view all of my past reviews.
 * As a logged in user, I should be able to update or delete my past reviews from the business page or the my-reviews page.
 
+***
+
+## Businesses
+
+* As any user, I want to be able to view all of the available businesses and navigate them by category.
+
+***
+
+## Items
+
+* As any user, I want to be able to view all of the available items from a business in a list.
+* As any user, I want to be able to click a specific item from a business and get a popup with all of its detailed information.
