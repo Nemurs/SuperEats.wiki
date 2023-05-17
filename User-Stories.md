@@ -55,6 +55,8 @@
 
 ***
 
+# Future Implementation
+
 ## Businesses
 
 * As any user, I want to be able to view all of the available businesses and navigate them by category.
