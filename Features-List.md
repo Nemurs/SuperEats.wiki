@@ -18,6 +18,8 @@
 * Logged in users can submit reviews for places they have ordered from.
 * Logged in users can edit and delete their reviews.
 
+# Future Implementation
+
 ## Businesses - Read
 
 * All users can see all of the available businesses.
