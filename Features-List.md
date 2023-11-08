@@ -18,8 +18,6 @@
 * Logged in users can submit reviews for places they have ordered from.
 * Logged in users can edit and delete their reviews.
 
-# Future Implementation
-
 ## Businesses - Read
 
 * All users can see all of the available businesses.
@@ -28,10 +26,10 @@
 
 * All users can see all of the available items that belong to a certain business.
 
-## Bonus Features
+# Future Implementation / Bonus Features
 
 * Google Maps API integration so you can see business locations on map.
-* AWS integration for pictures.
-* Allow users to search for businesses.
+* AWS integration for pictures. ✅
+* Allow users to search for businesses. ✅
 * Favorites Section
 
